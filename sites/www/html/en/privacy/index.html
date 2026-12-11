@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy · charemma.de</title>
+<meta name="description" content="What data this website processes when you visit, and why.">
+<link rel="canonical" href="https://charemma.de/en/privacy/">
+<link rel="alternate" hreflang="de" href="https://charemma.de/datenschutz/">
+<link rel="alternate" hreflang="en" href="https://charemma.de/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://charemma.de/datenschutz/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Styles taken from the start page (index.html), reduced to what this page uses */
+:root {
+  --paper: #f5f6f7;
+  --ink: #13202b;
+  --text: #3a4852;
+  --muted: #62717b;
+  --line: #d6dde2;
+  --line-2: #b9c5cc;
+  --grid: rgba(30, 70, 110, 0.055);
+  --grid-major: rgba(30, 70, 110, 0.1);
+  --accent: #1e5bb8;
+  --on-accent: #ffffff;
+  --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --container: 1240px;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --paper: #0b1824; --ink: #e6eef3; --text: #a9bac5; --muted: #7c8f9b;
+  --line: #1c3040; --line-2: #2b4356; --grid: rgba(150, 195, 235, 0.05); --grid-major: rgba(150, 195, 235, 0.09);
+  --accent: #6aa8ff; --on-accent: #06101f;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); font-family: var(--font-sans); font-size: 17px; line-height: 1.6;
+  background-color: var(--paper);
+  background-image: linear-gradient(var(--grid-major) 1px, transparent 1px), linear-gradient(90deg, var(--grid-major) 1px, transparent 1px), linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px; background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+::selection { background: var(--accent); color: var(--on-accent); }
+.wrap { max-width: var(--container); margin: 0 auto; padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); }
+.head { border-bottom: 1px solid var(--line-2); }
+.head__in { display: flex; align-items: center; min-height: 64px; }
+.brand { font-family: var(--font-mono); font-size: 14.5px; display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
+.brand__u { color: var(--muted); }
+.legal { max-width: 760px; padding-block: 56px 96px; color: var(--text); }
+.legal__back { font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
+.legal__back:hover { color: var(--accent); }
+.legal h1 { margin: 24px 0 12px; color: var(--ink); font-size: clamp(36px, 6vw, 56px); line-height: 1.05; font-weight: 600; }
+.legal__lead { margin: 0 0 40px; font-size: 19px; }
+.legal h2 { margin: 36px 0 10px; color: var(--ink); font-size: 22px; line-height: 1.3; font-weight: 600; }
+.legal p { margin: 0 0 16px; }
+.legal p a { color: var(--accent); border-bottom: 1px solid var(--line-2); }
+.foot { border-top: 1px solid var(--ink); background: var(--paper); }
+.foot__in { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-block: 24px 32px; font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
+.foot a { color: var(--muted); padding: 6px 0; display: inline-block; }
+.foot a:hover { color: var(--accent); }
+@media (max-width: 600px) {
+  .wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+}
+</style>
+<script data-goatcounter="https://stats.charemma.de/count" data-goatcounter-settings='{"path": "charemma.de/en/privacy/"}' async src="https://stats.charemma.de/count.js"></script>
+<script>
+  try { var t0 = localStorage.getItem('platform-theme'); if (t0 === 'dark' || t0 === 'light') document.documentElement.dataset.theme = t0; } catch (e) {}
+</script>
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap head__in">
+    <a class="brand" href="/en/"><span class="brand__u">charemma@platform:</span>~$</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="legal">
+    <a class="legal__back" href="/en/">&larr; back to the start page</a>
+    <h1>Privacy</h1>
+    <p class="legal__lead">What this website records about your visit and why. In short: no cookies, and the statistics are not shared with third parties.</p>
+
+    <p>This is a translation. The <a href="/datenschutz/" hreflang="de">German version</a> is authoritative.</p>
+
+    <h2>Controller</h2>
+    <p>Charalambos Emmanouilidis<br>Email: <a href="mailto:me@charemma.de">me@charemma.de</a></p>
+
+    <h2>Analytics with GoatCounter</h2>
+    <p>This website counts page views with GoatCounter. GoatCounter is self-hosted at stats.charemma.de on my own server.</p>
+    <p>No cookies are set and nothing is stored on your device. GoatCounter stores no IP addresses. It records the page visited, the referring page, browser and operating system, the screen size and the country derived from the IP address.</p>
+    <p>The statistics are not shared with third parties.</p>
+    <p>The legal basis is my legitimate interest in knowing how the website is used (Art. 6(1)(f) GDPR).</p>
+
+    <h2>Server logs</h2>
+    <p>A reverse proxy sits in front of the website. It logs every request with your IP address, the time, the domain and address requested, the status code, the referring page and the browser (user agent).</p>
+    <p>This lets me keep the service running, find errors, spot scans and attacks, and get a rough picture of where visits come from.</p>
+    <p>Only I review the log, in a non-public view on my own server. It derives country and network (provider) from the IP address using a database that sits on the same server. The log is not shared with third parties.</p>
+    <p>The log is not archived. It exists only in the proxy's container log and in a temporary working directory. Both are truncated beyond a fixed size and are lost whenever the proxy restarts. There is no fixed retention period beyond that.</p>
+    <p>The legal basis is my legitimate interest in running the website securely and knowing roughly where visits come from (Art. 6(1)(f) GDPR).</p>
+
+    <h2>Hosting</h2>
+    <p>The website and the statistics run on servers of Hetzner Online GmbH in Germany (EU). Hetzner processes the data as a processor.</p>
+
+    <h2>Cloudflare</h2>
+    <p>Requests to charemma.de pass through the proxy of Cloudflare, Inc. Cloudflare processes your IP address to deliver the site and fend off attacks, and acts as a processor. Cloudflare passes the IP address on to my server, where it ends up in the server log.</p>
+    <p>Cloudflare, Inc. is based in the USA, so data may be transferred to a third country. The basis for this is the EU-US Data Privacy Framework.</p>
+
+    <h2>Your rights</h2>
+    <p>You have the right to access, rectification, erasure and restriction of processing, and the right to object to processing. To exercise these rights, contact the email address above.</p>
+    <p>You can also lodge a complaint with a data protection supervisory authority.</p>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>&copy; 2026 Charalambos Emmanouilidis</span>
+    <a href="/en/">charemma.de</a>
+    <a href="/en/legal-notice/">Legal notice</a>
+    <a href="/en/privacy/" aria-current="page">Privacy</a>
+  </div>
+</footer>
+
+</body>
+</html>
